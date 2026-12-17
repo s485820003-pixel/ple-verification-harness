@@ -1,0 +1,22 @@
+test_agree (test_verification.TestGate.test_agree) ... ok
+test_csv_schema (test_verification.TestGate.test_csv_schema) ... ok
+test_dimension_mismatch (test_verification.TestGate.test_dimension_mismatch) ... ok
+test_disagree (test_verification.TestGate.test_disagree) ... ok
+test_empty (test_verification.TestGate.test_empty) ... ok
+test_nan_scan (test_verification.TestGate.test_nan_scan) ... ok
+test_unit_prefix_slip (test_verification.TestGate.test_unit_prefix_slip) ... ok
+test_chain (test_verification.TestLedger.test_chain) ... ok
+test_missing (test_verification.TestLedger.test_missing) ... ok
+test_tamper_detected (test_verification.TestLedger.test_tamper_detected) ... ok
+test_density_dim (test_verification.TestUnits.test_density_dim) ... ok
+test_kn_to_n (test_verification.TestUnits.test_kn_to_n) ... ok
+test_mismatch_raises (test_verification.TestUnits.test_mismatch_raises) ... ok
+test_mm_to_m (test_verification.TestUnits.test_mm_to_m) ... ok
+test_pressure_dim (test_verification.TestUnits.test_pressure_dim) ... ok
+test_unknown_unit (test_verification.TestUnits.test_unknown_unit) ... ok
+test_velocity_dim (test_verification.TestUnits.test_velocity_dim) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.001s
+
+OK

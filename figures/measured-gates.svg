@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="100%" height="100%" fill="#0f172a"/>
+<text x="40" y="60" font-family="sans-serif" font-size="34" fill="#f8fafc" font-weight="700">Measured gate tests (17 unit tests, all passing)</text>
+<rect x="40" y="120" width="1020" height="72" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+<text x="65" y="152" font-family="sans-serif" font-size="24" fill="#f8fafc" font-weight="700">Units and dimensions</text>
+<text x="65" y="178" font-family="sans-serif" font-size="19" fill="#cbd5e1">7 tests: mm to m, kN to N, density, pressure, velocity, mismatches</text>
+<rect x="40" y="212" width="1020" height="72" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="3"/>
+<text x="65" y="244" font-family="sans-serif" font-size="24" fill="#f8fafc" font-weight="700">Provenance ledger</text>
+<text x="65" y="270" font-family="sans-serif" font-size="19" fill="#cbd5e1">3 tests: hash chain, tamper detection, missing provenance</text>
+<rect x="40" y="304" width="1020" height="72" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="3"/>
+<text x="65" y="336" font-family="sans-serif" font-size="24" fill="#f8fafc" font-weight="700">Re-calculation gate</text>
+<text x="65" y="362" font-family="sans-serif" font-size="19" fill="#cbd5e1">4 tests: agreement, disagreement, unit-prefix slip, dimension error</text>
+<rect x="40" y="396" width="1020" height="72" rx="14" fill="#1e293b" stroke="#f472b6" stroke-width="3"/>
+<text x="65" y="428" font-family="sans-serif" font-size="24" fill="#f8fafc" font-weight="700">Artefact scans</text>
+<text x="65" y="454" font-family="sans-serif" font-size="19" fill="#cbd5e1">3 tests: NaN scan, CSV schema, empty artefact</text>
+<rect x="40" y="488" width="1020" height="72" rx="14" fill="#1e293b" stroke="#f8fafc" stroke-width="3"/>
+<text x="65" y="520" font-family="sans-serif" font-size="24" fill="#f8fafc" font-weight="700">Not a dev score</text>
+<text x="65" y="546" font-family="sans-serif" font-size="19" fill="#cbd5e1">These are deterministic unit tests, not 29-task dev results</text>
+</svg>

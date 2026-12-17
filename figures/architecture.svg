@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<rect width="100%" height="100%" fill="#0f172a"/>
+<text x="40" y="60" font-family="sans-serif" font-size="34" fill="#f8fafc" font-weight="700">Verification-first harness architecture</text>
+<rect x="40" y="120" width="1020" height="72" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+<text x="65" y="152" font-family="sans-serif" font-size="24" fill="#f8fafc" font-weight="700">1  Planner</text>
+<text x="65" y="178" font-family="sans-serif" font-size="19" fill="#cbd5e1">Plan + provenance ledger: quantity | value | unit | source | method</text>
+<rect x="40" y="212" width="1020" height="72" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="3"/>
+<text x="65" y="244" font-family="sans-serif" font-size="24" fill="#f8fafc" font-weight="700">2  Worker (bash tool)</text>
+<text x="65" y="270" font-family="sans-serif" font-size="19" fill="#cbd5e1">Executes in task container; SI units carried through every step</text>
+<rect x="40" y="304" width="1020" height="72" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="3"/>
+<text x="65" y="336" font-family="sans-serif" font-size="24" fill="#f8fafc" font-weight="700">3  Deterministic gates</text>
+<text x="65" y="362" font-family="sans-serif" font-size="19" fill="#cbd5e1">Dimension check, NaN/Inf and schema scan, hash-chained ledger</text>
+<rect x="40" y="396" width="1020" height="72" rx="14" fill="#1e293b" stroke="#f472b6" stroke-width="3"/>
+<text x="65" y="428" font-family="sans-serif" font-size="24" fill="#f8fafc" font-weight="700">4  Independent re-calculation</text>
+<text x="65" y="454" font-family="sans-serif" font-size="19" fill="#cbd5e1">Second derivation must agree within 2%; order-of-magnitude guard</text>
+<rect x="40" y="488" width="1020" height="72" rx="14" fill="#1e293b" stroke="#a78bfa" stroke-width="3"/>
+<text x="65" y="520" font-family="sans-serif" font-size="24" fill="#f8fafc" font-weight="700">5  Verifier</text>
+<text x="65" y="546" font-family="sans-serif" font-size="19" fill="#cbd5e1">Audits ledger, units and re-calculation before accepting outputs</text>
+</svg>
